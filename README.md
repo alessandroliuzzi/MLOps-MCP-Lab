@@ -4,10 +4,10 @@ End-to-end MLOps pipeline for **Telco Customer Churn** prediction, combining rep
 
 ## Live Deployment
 
-- **Base URL:** `[https://mlops-mcp-lab.onrender.com](https://mlops-mcp-lab.onrender.com)`
-- **Health check:** `GET [https://mlops-mcp-lab.onrender.com/health](https://mlops-mcp-lab.onrender.com/health)`
-- **Interactive API docs (Swagger):** `[https://mlops-mcp-lab.onrender.com/docs](https://mlops-mcp-lab.onrender.com/docs)`
-- **MCP endpoint (Streamable HTTP):** `[https://mlops-mcp-lab.onrender.com/mcp](https://mlops-mcp-lab.onrender.com/mcp)`
+- **Base URL:** https://mlops-mcp-lab.onrender.com
+- **Health check:** `GET` https://mlops-mcp-lab.onrender.com/health
+- **Interactive API docs (Swagger):** https://mlops-mcp-lab.onrender.com/docs
+- **MCP endpoint (Streamable HTTP):** https://mlops-mcp-lab.onrender.com/mcp/
 
 > *Note: On Render's free tier, the service spins down after inactivity; the first request after idle time may take 30–60 seconds.*
 
